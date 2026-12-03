@@ -11,6 +11,9 @@
           "2023-01-22T06:11:56.318Z"
         ]
       },
+      "dateEndApplicability": {
+        "xsd:date": "2026-12-31"
+      },
       "modified": {
         "xsd:dateTime": [
           "2023-01-22T06:11:56.318Z"
@@ -38,14 +41,14 @@
       "uri": "https://fedlex.data.admin.ch/eli/cc/2011/313/20130101/it",
       "type": "Expression",
       "references": {
+        "language": "http://publications.europa.eu/resource/authority/language/ITA",
         "isEmbodiedBy": [
           "https://fedlex.data.admin.ch/eli/cc/2011/313/20130101/it/html",
           "https://fedlex.data.admin.ch/eli/cc/2011/313/20130101/it/doc",
           "https://fedlex.data.admin.ch/eli/cc/2011/313/20130101/it/docx",
           "https://fedlex.data.admin.ch/eli/cc/2011/313/20130101/it/pdf-a",
           "https://fedlex.data.admin.ch/eli/cc/2011/313/20130101/it/xml"
-        ],
-        "language": "http://publications.europa.eu/resource/authority/language/ITA"
+        ]
       },
       "attributes": {
         "title": {
@@ -69,14 +72,14 @@
       "uri": "https://fedlex.data.admin.ch/eli/cc/2011/313/20130101/fr",
       "type": "Expression",
       "references": {
+        "language": "http://publications.europa.eu/resource/authority/language/FRA",
         "isEmbodiedBy": [
+          "https://fedlex.data.admin.ch/eli/cc/2011/313/20130101/fr/doc",
           "https://fedlex.data.admin.ch/eli/cc/2011/313/20130101/fr/docx",
           "https://fedlex.data.admin.ch/eli/cc/2011/313/20130101/fr/html",
-          "https://fedlex.data.admin.ch/eli/cc/2011/313/20130101/fr/doc",
           "https://fedlex.data.admin.ch/eli/cc/2011/313/20130101/fr/xml",
           "https://fedlex.data.admin.ch/eli/cc/2011/313/20130101/fr/pdf-a"
-        ],
-        "language": "http://publications.europa.eu/resource/authority/language/FRA"
+        ]
       },
       "attributes": {
         "title": {
@@ -88,14 +91,14 @@
       "uri": "https://fedlex.data.admin.ch/eli/cc/2011/313/20130101/en",
       "type": "Expression",
       "references": {
+        "language": "http://publications.europa.eu/resource/authority/language/ENG",
         "isEmbodiedBy": [
           "https://fedlex.data.admin.ch/eli/cc/2011/313/20130101/en/xml",
           "https://fedlex.data.admin.ch/eli/cc/2011/313/20130101/en/html",
           "https://fedlex.data.admin.ch/eli/cc/2011/313/20130101/en/pdf-a",
           "https://fedlex.data.admin.ch/eli/cc/2011/313/20130101/en/docx",
           "https://fedlex.data.admin.ch/eli/cc/2011/313/20130101/en/doc"
-        ],
-        "language": "http://publications.europa.eu/resource/authority/language/ENG"
+        ]
       },
       "attributes": {
         "title": {
@@ -107,20 +110,27 @@
       "uri": "https://fedlex.data.admin.ch/eli/cc/2011/313/20130101/de",
       "type": "Expression",
       "references": {
+        "language": "http://publications.europa.eu/resource/authority/language/DEU",
         "isEmbodiedBy": [
           "https://fedlex.data.admin.ch/eli/cc/2011/313/20130101/de/pdf-a",
           "https://fedlex.data.admin.ch/eli/cc/2011/313/20130101/de/docx",
           "https://fedlex.data.admin.ch/eli/cc/2011/313/20130101/de/html",
           "https://fedlex.data.admin.ch/eli/cc/2011/313/20130101/de/doc",
           "https://fedlex.data.admin.ch/eli/cc/2011/313/20130101/de/xml"
-        ],
-        "language": "http://publications.europa.eu/resource/authority/language/DEU"
+        ]
       },
       "attributes": {
         "title": {
           "xsd:string": "Consolidation: 935.621 - 2013-01-01"
         }
       }
+    },
+    {
+      "uri": "http://publications.europa.eu/resource/authority/language/ITA",
+      "type": [
+        "Concept",
+        "Language"
+      ]
     },
     {
       "uri": "https://fedlex.data.admin.ch/eli/cc/2011/313/20130101/it/html",
@@ -198,9 +208,6 @@
         "publisher": "https://fedlex.data.admin.ch/vocabulary/legal-institution/2"
       },
       "attributes": {
-        "manifestationNotToBePrinted": {
-          "xsd:boolean": true
-        },
         "format": {
           "rdfs:Resource": "http://publications.europa.eu/resource/authority/file-type/DOCX"
         },
@@ -241,9 +248,6 @@
         "publisher": "https://fedlex.data.admin.ch/vocabulary/legal-institution/2"
       },
       "attributes": {
-        "manifestationNotToBePrinted": {
-          "xsd:boolean": true
-        },
         "format": {
           "rdfs:Resource": "http://publications.europa.eu/resource/authority/file-type/PDF"
         },
@@ -326,18 +330,34 @@
       }
     },
     {
-      "uri": "http://publications.europa.eu/resource/authority/language/ITA",
+      "uri": "http://publications.europa.eu/resource/authority/language/ROH",
       "type": [
         "Concept",
         "Language"
       ]
     },
     {
-      "uri": "http://publications.europa.eu/resource/authority/language/ROH",
+      "uri": "http://publications.europa.eu/resource/authority/language/FRA",
       "type": [
         "Concept",
         "Language"
       ]
+    },
+    {
+      "uri": "https://fedlex.data.admin.ch/eli/cc/2011/313/20130101/fr/doc",
+      "type": "Manifestation",
+      "references": {
+        "rightsHolder": "https://fedlex.data.admin.ch/vocabulary/legal-institution/2",
+        "publisher": "https://fedlex.data.admin.ch/vocabulary/legal-institution/2"
+      },
+      "attributes": {
+        "format": {
+          "rdfs:Resource": "http://publications.europa.eu/resource/authority/file-type/DOC"
+        },
+        "userFormat": {
+          "rdfs:Resource": "https://fedlex.data.admin.ch/vocabulary/user-format/doc"
+        }
+      }
     },
     {
       "uri": "https://fedlex.data.admin.ch/eli/cc/2011/313/20130101/fr/docx",
@@ -347,9 +367,6 @@
         "publisher": "https://fedlex.data.admin.ch/vocabulary/legal-institution/2"
       },
       "attributes": {
-        "manifestationNotToBePrinted": {
-          "xsd:boolean": true
-        },
         "format": {
           "rdfs:Resource": "http://publications.europa.eu/resource/authority/file-type/DOCX"
         },
@@ -433,22 +450,6 @@
       }
     },
     {
-      "uri": "https://fedlex.data.admin.ch/eli/cc/2011/313/20130101/fr/doc",
-      "type": "Manifestation",
-      "references": {
-        "rightsHolder": "https://fedlex.data.admin.ch/vocabulary/legal-institution/2",
-        "publisher": "https://fedlex.data.admin.ch/vocabulary/legal-institution/2"
-      },
-      "attributes": {
-        "format": {
-          "rdfs:Resource": "http://publications.europa.eu/resource/authority/file-type/DOC"
-        },
-        "userFormat": {
-          "rdfs:Resource": "https://fedlex.data.admin.ch/vocabulary/user-format/doc"
-        }
-      }
-    },
-    {
       "uri": "https://fedlex.data.admin.ch/eli/cc/2011/313/20130101/fr/xml",
       "type": "Manifestation",
       "references": {
@@ -506,9 +507,6 @@
         "publisher": "https://fedlex.data.admin.ch/vocabulary/legal-institution/2"
       },
       "attributes": {
-        "manifestationNotToBePrinted": {
-          "xsd:boolean": true
-        },
         "format": {
           "rdfs:Resource": "http://publications.europa.eu/resource/authority/file-type/PDF"
         },
@@ -539,7 +537,7 @@
       }
     },
     {
-      "uri": "http://publications.europa.eu/resource/authority/language/FRA",
+      "uri": "http://publications.europa.eu/resource/authority/language/ENG",
       "type": [
         "Concept",
         "Language"
@@ -655,9 +653,6 @@
         "publisher": "https://fedlex.data.admin.ch/vocabulary/legal-institution/2"
       },
       "attributes": {
-        "manifestationNotToBePrinted": {
-          "xsd:boolean": true
-        },
         "format": {
           "rdfs:Resource": "http://publications.europa.eu/resource/authority/file-type/PDF"
         },
@@ -699,9 +694,6 @@
         "publisher": "https://fedlex.data.admin.ch/vocabulary/legal-institution/2"
       },
       "attributes": {
-        "manifestationNotToBePrinted": {
-          "xsd:boolean": true
-        },
         "format": {
           "rdfs:Resource": "http://publications.europa.eu/resource/authority/file-type/DOCX"
         },
@@ -757,7 +749,7 @@
       }
     },
     {
-      "uri": "http://publications.europa.eu/resource/authority/language/ENG",
+      "uri": "http://publications.europa.eu/resource/authority/language/DEU",
       "type": [
         "Concept",
         "Language"
@@ -771,9 +763,6 @@
         "publisher": "https://fedlex.data.admin.ch/vocabulary/legal-institution/2"
       },
       "attributes": {
-        "manifestationNotToBePrinted": {
-          "xsd:boolean": true
-        },
         "format": {
           "rdfs:Resource": "http://publications.europa.eu/resource/authority/file-type/PDF"
         },
@@ -813,9 +802,6 @@
         "publisher": "https://fedlex.data.admin.ch/vocabulary/legal-institution/2"
       },
       "attributes": {
-        "manifestationNotToBePrinted": {
-          "xsd:boolean": true
-        },
         "format": {
           "rdfs:Resource": "http://publications.europa.eu/resource/authority/file-type/DOCX"
         },
@@ -967,13 +953,6 @@
       }
     },
     {
-      "uri": "http://publications.europa.eu/resource/authority/language/DEU",
-      "type": [
-        "Concept",
-        "Language"
-      ]
-    },
-    {
       "uri": "https://fedlex.data.admin.ch/vocabulary/legal-institution/2",
       "type": [
         "Concept",
@@ -1045,14 +1024,14 @@
           "http://publications.europa.eu/resource/authority/language/DEU": {
             "manifestation": [
               {
-                "format": "http://publications.europa.eu/resource/authority/file-type/DOC",
-                "fileUrl": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/oc/2012/418/de/doc/fedlex-data-admin-ch-eli-oc-2012-418-de-doc.doc",
-                "uri": "https://fedlex.data.admin.ch/eli/oc/2012/418/de/doc"
-              },
-              {
                 "format": "http://publications.europa.eu/resource/authority/file-type/PDF",
                 "fileUrl": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/oc/2012/418/de/pdf-a/fedlex-data-admin-ch-eli-oc-2012-418-de-pdf-a.pdf",
                 "uri": "https://fedlex.data.admin.ch/eli/oc/2012/418/de/pdf-a"
+              },
+              {
+                "format": "http://publications.europa.eu/resource/authority/file-type/DOC",
+                "fileUrl": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/oc/2012/418/de/doc/fedlex-data-admin-ch-eli-oc-2012-418-de-doc.doc",
+                "uri": "https://fedlex.data.admin.ch/eli/oc/2012/418/de/doc"
               }
             ],
             "memorialLabel": "AS 2012 3631",
@@ -1137,6 +1116,7 @@
         "language": [
           "http://publications.europa.eu/resource/authority/language/ITA"
         ],
+        "historicalImpactForLanguage": false,
         "impactType": "https://fedlex.data.admin.ch/vocabulary/impact-type/6",
         "historicalImpact": false
       },
@@ -1150,6 +1130,7 @@
         "language": [
           "http://publications.europa.eu/resource/authority/language/DEU"
         ],
+        "historicalImpactForLanguage": false,
         "impactType": "https://fedlex.data.admin.ch/vocabulary/impact-type/1",
         "decisionDate": "2012-06-15",
         "historicalImpact": false
@@ -1164,6 +1145,7 @@
         "language": [
           "http://publications.europa.eu/resource/authority/language/FRA"
         ],
+        "historicalImpactForLanguage": false,
         "impactType": "https://fedlex.data.admin.ch/vocabulary/impact-type/1",
         "decisionDate": "2012-06-15",
         "historicalImpact": false
@@ -1178,11 +1160,13 @@
         "language": [
           "http://publications.europa.eu/resource/authority/language/ITA"
         ],
+        "historicalImpactForLanguage": false,
         "impactType": "https://fedlex.data.admin.ch/vocabulary/impact-type/1",
         "decisionDate": "2012-06-15",
         "historicalImpact": false
       }
     ],
+    "groupIdentifier": "https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11121",
     "classifiedByTaxonomyEntryLabel": {
       "de": "SR 935.621",
       "fr": "RS 935.621",

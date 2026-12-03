@@ -12,6 +12,9 @@
       "dateEntryInForce": {
         "xsd:date": "2021-06-19"
       },
+      "timeEntryInForce": {
+        "xsd:time": "00:00:00"
+      },
       "modified": {
         "xsd:dateTime": [
           "2021-06-17T22:00:00.000Z"
@@ -36,6 +39,9 @@
       },
       "sequenceInTheYearOfPublication": {
         "xsd:int": 354
+      },
+      "retroactiveEntryInForce": {
+        "xsd:boolean": false
       }
     },
     "references": {
@@ -81,6 +87,9 @@
         "title": {
           "xsd:string": "Legge federale sulle basi legali delle ordinanze del Consiglio federale volte a far fronte all’epidemia di COVID-19 (Legge COVID-19) (Indennità per perdita di guadagno, sport e limitazioni della capienza)"
         },
+        "titleAlternative": {
+          "xsd:string": "Legge COVID-19"
+        },
         "titleShort": {
           "xsd:string": "Legge COVID-19"
         },
@@ -111,6 +120,9 @@
         },
         "title": {
           "xsd:string": "Bundesgesetz über die gesetzlichen Grundlagen für Verordnungen des Bundesrates zur Bewältigung der Covid-19-Epidemie (Covid-19-Gesetz) (Erwerbsausfallentschädigung, Sport und Kapazitätsbeschränkungen)"
+        },
+        "titleAlternative": {
+          "xsd:string": "Covid-19-Gesetz"
         },
         "titleShort": {
           "xsd:string": "Covid-19-Gesetz"
@@ -143,6 +155,9 @@
         "title": {
           "xsd:string": "Loi fédérale sur les bases légales des ordonnances du Conseil fédéral visant à surmonter l’épidémie de COVID-19 (Loi COVID-19) (Allocations pour perte de gain, sport et restrictions de capacité)"
         },
+        "titleAlternative": {
+          "xsd:string": "Loi COVID-19"
+        },
         "titleShort": {
           "xsd:string": "Loi COVID-19"
         },
@@ -163,7 +178,28 @@
       "type": [
         "Memorial",
         "Work"
-      ]
+      ],
+      "attributes": {
+        "memorialNumber": {
+          "xsd:int": 91
+        },
+        "isMemberOf": {
+          "rdfs:Resource": "https://fedlex.data.admin.ch/eli/collection/oc/2021"
+        },
+        "memorialYear": {
+          "xsd:int": 2021
+        },
+        "publicationDate": {
+          "xsd:date": "2021-06-18"
+        }
+      },
+      "references": {
+        "isRealizedBy": [
+          "https://fedlex.data.admin.ch/eli/collection/oc/2021/91/de",
+          "https://fedlex.data.admin.ch/eli/collection/oc/2021/91/fr",
+          "https://fedlex.data.admin.ch/eli/collection/oc/2021/91/it"
+        ]
+      }
     },
     {
       "uri": "https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/9795",
@@ -182,6 +218,10 @@
     {
       "uri": "https://fedlex.data.admin.ch/eli/oc/2021/354/it/docx",
       "type": "Manifestation",
+      "references": {
+        "rightsHolder": "https://fedlex.data.admin.ch/vocabulary/legal-institution/262",
+        "publisher": "https://fedlex.data.admin.ch/vocabulary/legal-institution/262"
+      },
       "attributes": {
         "format": {
           "rdfs:Resource": "http://publications.europa.eu/resource/authority/file-type/DOCX"
@@ -243,6 +283,10 @@
     {
       "uri": "https://fedlex.data.admin.ch/eli/oc/2021/354/de/docx",
       "type": "Manifestation",
+      "references": {
+        "rightsHolder": "https://fedlex.data.admin.ch/vocabulary/legal-institution/262",
+        "publisher": "https://fedlex.data.admin.ch/vocabulary/legal-institution/262"
+      },
       "attributes": {
         "format": {
           "rdfs:Resource": "http://publications.europa.eu/resource/authority/file-type/DOCX"
@@ -268,6 +312,10 @@
     {
       "uri": "https://fedlex.data.admin.ch/eli/oc/2021/354/fr/docx",
       "type": "Manifestation",
+      "references": {
+        "rightsHolder": "https://fedlex.data.admin.ch/vocabulary/legal-institution/262",
+        "publisher": "https://fedlex.data.admin.ch/vocabulary/legal-institution/262"
+      },
       "attributes": {
         "format": {
           "rdfs:Resource": "http://publications.europa.eu/resource/authority/file-type/DOCX"
@@ -300,6 +348,49 @@
           "rdfs:Resource": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/oc/2021/354/fr/pdf-a/fedlex-data-admin-ch-eli-oc-2021-354-fr-pdf-a.pdf"
         }
       }
+    },
+    {
+      "uri": "https://fedlex.data.admin.ch/eli/collection/oc/2021/91/de",
+      "type": "Expression",
+      "references": {
+        "language": "http://publications.europa.eu/resource/authority/language/DEU"
+      },
+      "attributes": {
+        "title": {
+          "xsd:string": ""
+        }
+      }
+    },
+    {
+      "uri": "https://fedlex.data.admin.ch/eli/collection/oc/2021/91/fr",
+      "type": "Expression",
+      "references": {
+        "language": "http://publications.europa.eu/resource/authority/language/FRA"
+      },
+      "attributes": {
+        "title": {
+          "xsd:string": ""
+        }
+      }
+    },
+    {
+      "uri": "https://fedlex.data.admin.ch/eli/collection/oc/2021/91/it",
+      "type": "Expression",
+      "references": {
+        "language": "http://publications.europa.eu/resource/authority/language/ITA"
+      },
+      "attributes": {
+        "title": {
+          "xsd:string": ""
+        }
+      }
+    },
+    {
+      "uri": "https://fedlex.data.admin.ch/vocabulary/legal-institution/262",
+      "type": [
+        "Concept",
+        "LegalInstitution"
+      ]
     }
   ],
   "facets": {
@@ -335,7 +426,12 @@
         "21.033"
       ]
     },
-    "modified": "2021-06-18T15:33:39.547644",
+    "titleAlternative": {
+      "de": "Covid-19-Gesetz",
+      "it": "Legge COVID-19",
+      "fr": "Loi COVID-19"
+    },
+    "modified": "2026-12-03T14:16:05.374931",
     "theme": {
       "themeId": "8",
       "themeUri": "https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/9225"
