@@ -9,17 +9,6 @@
       "legalResourceGenre": {
         "rdfs:Resource": "https://fedlex.data.admin.ch/vocabulary/legal-resource-genre/200"
       },
-      "dateDocument": {
-        "xsd:date": "2013-02-13"
-      },
-      "created": {
-        "xsd:dateTime": [
-          "2013-02-18T23:00:00.000Z"
-        ]
-      },
-      "sequenceInTheYearOfPublication": {
-        "xsd:int": 117
-      },
       "dateEntryInForce": {
         "xsd:date": "2013-03-01"
       },
@@ -36,17 +25,31 @@
       },
       "publicationDate": {
         "xsd:date": "2013-02-19"
+      },
+      "legalResourceFamilyType": {
+        "rdfs:Resource": "https://fedlex.data.admin.ch/vocabulary/resource-family/oc"
+      },
+      "dateDocument": {
+        "xsd:date": "2013-02-13"
+      },
+      "created": {
+        "xsd:dateTime": [
+          "2013-02-18T23:00:00.000Z"
+        ]
+      },
+      "sequenceInTheYearOfPublication": {
+        "xsd:int": 117
       }
     },
     "references": {
       "responsibilityOf": "https://fedlex.data.admin.ch/vocabulary/legal-institution/11",
-      "workHasAnnex": [
-        "https://fedlex.data.admin.ch/eli/oe/2013/1"
-      ],
       "isRealizedBy": [
         "https://fedlex.data.admin.ch/eli/oc/2013/117/it",
         "https://fedlex.data.admin.ch/eli/oc/2013/117/fr",
         "https://fedlex.data.admin.ch/eli/oc/2013/117/de"
+      ],
+      "workHasAnnex": [
+        "https://fedlex.data.admin.ch/eli/oe/2013/1"
       ],
       "isPartOf": "https://fedlex.data.admin.ch/eli/collection/oc/2013/6",
       "classifiedByTaxonomyEntry": "https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11534"
@@ -59,21 +62,6 @@
         "Concept",
         "LegalInstitution"
       ]
-    },
-    {
-      "uri": "https://fedlex.data.admin.ch/eli/oe/2013/1",
-      "type": "Work",
-      "references": {
-        "isRealizedBy": [
-          "https://fedlex.data.admin.ch/eli/oe/2013/1/fr",
-          "https://fedlex.data.admin.ch/eli/oe/2013/1/de"
-        ]
-      },
-      "attributes": {
-        "order": {
-          "xsd:int": 0
-        }
-      }
     },
     {
       "uri": "https://fedlex.data.admin.ch/eli/oc/2013/117/it",
@@ -190,6 +178,21 @@
       }
     },
     {
+      "uri": "https://fedlex.data.admin.ch/eli/oe/2013/1",
+      "type": "Work",
+      "references": {
+        "isRealizedBy": [
+          "https://fedlex.data.admin.ch/eli/oe/2013/1/fr",
+          "https://fedlex.data.admin.ch/eli/oe/2013/1/de"
+        ]
+      },
+      "attributes": {
+        "order": {
+          "xsd:int": 0
+        }
+      }
+    },
+    {
       "uri": "https://fedlex.data.admin.ch/eli/collection/oc/2013/6",
       "type": [
         "Memorial",
@@ -202,36 +205,6 @@
         "Concept",
         "LegalTaxonomy"
       ]
-    },
-    {
-      "uri": "https://fedlex.data.admin.ch/eli/oe/2013/1/fr",
-      "type": "Expression",
-      "references": {
-        "language": "http://publications.europa.eu/resource/authority/language/FRA",
-        "isEmbodiedBy": [
-          "https://fedlex.data.admin.ch/eli/oe/2013/1/fr/pdf"
-        ]
-      },
-      "attributes": {
-        "title": {
-          "xsd:string": ""
-        }
-      }
-    },
-    {
-      "uri": "https://fedlex.data.admin.ch/eli/oe/2013/1/de",
-      "type": "Expression",
-      "references": {
-        "language": "http://publications.europa.eu/resource/authority/language/DEU",
-        "isEmbodiedBy": [
-          "https://fedlex.data.admin.ch/eli/oe/2013/1/de/pdf"
-        ]
-      },
-      "attributes": {
-        "title": {
-          "xsd:string": ""
-        }
-      }
     },
     {
       "uri": "http://publications.europa.eu/resource/authority/language/ITA",
@@ -480,6 +453,43 @@
       }
     },
     {
+      "uri": "https://fedlex.data.admin.ch/eli/oe/2013/1/fr",
+      "type": "Expression",
+      "references": {
+        "language": "http://publications.europa.eu/resource/authority/language/FRA",
+        "isEmbodiedBy": [
+          "https://fedlex.data.admin.ch/eli/oe/2013/1/fr/pdf"
+        ]
+      },
+      "attributes": {
+        "title": {
+          "xsd:string": ""
+        }
+      }
+    },
+    {
+      "uri": "https://fedlex.data.admin.ch/eli/oe/2013/1/de",
+      "type": "Expression",
+      "references": {
+        "language": "http://publications.europa.eu/resource/authority/language/DEU",
+        "isEmbodiedBy": [
+          "https://fedlex.data.admin.ch/eli/oe/2013/1/de/pdf"
+        ]
+      },
+      "attributes": {
+        "title": {
+          "xsd:string": ""
+        }
+      }
+    },
+    {
+      "uri": "https://fedlex.data.admin.ch/vocabulary/legal-institution/2",
+      "type": [
+        "Concept",
+        "LegalInstitution"
+      ]
+    },
+    {
       "uri": "https://fedlex.data.admin.ch/eli/oe/2013/1/fr/pdf",
       "type": "Manifestation",
       "references": {
@@ -516,13 +526,6 @@
           "rdfs:Resource": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/oe/2013/1/de/pdf/fedlex-data-admin-ch-eli-oe-2013-1-de-pdf.pdf"
         }
       }
-    },
-    {
-      "uri": "https://fedlex.data.admin.ch/vocabulary/legal-institution/2",
-      "type": [
-        "Concept",
-        "LegalInstitution"
-      ]
     },
     {
       "uri": "https://fedlex.data.admin.ch/vocabulary/legal-institution/262",
@@ -579,6 +582,12 @@
       "de": "Kollektivanlagenverordnung",
       "it": "Ordinanza sugli investimenti collettivi",
       "fr": "Ordonnance sur les placements collectifs"
+    },
+    "groupIdentifier": "https://fedlex.data.admin.ch/eli/oc/2013/117",
+    "publicationDate": {
+      "fr:date": "2013-02-19",
+      "it:date": "2013-02-19",
+      "de:date": "2013-02-19"
     }
   },
   "content_join_field": {
