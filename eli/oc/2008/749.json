@@ -9,17 +9,6 @@
       "legalResourceGenre": {
         "rdfs:Resource": "https://fedlex.data.admin.ch/vocabulary/legal-resource-genre/100"
       },
-      "dateDocument": {
-        "xsd:date": "2008-10-15"
-      },
-      "created": {
-        "xsd:dateTime": [
-          "2008-11-24T23:00:00.000Z"
-        ]
-      },
-      "sequenceInTheYearOfPublication": {
-        "xsd:int": 749
-      },
       "dateEntryInForce": {
         "xsd:date": "2009-01-01"
       },
@@ -36,17 +25,31 @@
       },
       "publicationDate": {
         "xsd:date": "2008-11-25"
+      },
+      "legalResourceFamilyType": {
+        "rdfs:Resource": "https://fedlex.data.admin.ch/vocabulary/resource-family/oc"
+      },
+      "dateDocument": {
+        "xsd:date": "2008-10-15"
+      },
+      "created": {
+        "xsd:dateTime": [
+          "2008-11-24T23:00:00.000Z"
+        ]
+      },
+      "sequenceInTheYearOfPublication": {
+        "xsd:int": 749
       }
     },
     "references": {
       "responsibilityOf": "https://fedlex.data.admin.ch/vocabulary/legal-institution/24",
-      "workHasAnnex": [
-        "https://fedlex.data.admin.ch/eli/oe/2008/1"
-      ],
       "isRealizedBy": [
         "https://fedlex.data.admin.ch/eli/oc/2008/749/de",
         "https://fedlex.data.admin.ch/eli/oc/2008/749/fr",
         "https://fedlex.data.admin.ch/eli/oc/2008/749/it"
+      ],
+      "workHasAnnex": [
+        "https://fedlex.data.admin.ch/eli/oe/2008/1"
       ],
       "isPartOf": "https://fedlex.data.admin.ch/eli/collection/oc/2008/47",
       "classifiedByTaxonomyEntry": "https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11618"
@@ -59,21 +62,6 @@
         "Concept",
         "LegalInstitution"
       ]
-    },
-    {
-      "uri": "https://fedlex.data.admin.ch/eli/oe/2008/1",
-      "type": "Work",
-      "references": {
-        "isRealizedBy": [
-          "https://fedlex.data.admin.ch/eli/oe/2008/1/de",
-          "https://fedlex.data.admin.ch/eli/oe/2008/1/fr"
-        ]
-      },
-      "attributes": {
-        "order": {
-          "xsd:int": 0
-        }
-      }
     },
     {
       "uri": "https://fedlex.data.admin.ch/eli/oc/2008/749/de",
@@ -190,6 +178,21 @@
       }
     },
     {
+      "uri": "https://fedlex.data.admin.ch/eli/oe/2008/1",
+      "type": "Work",
+      "references": {
+        "isRealizedBy": [
+          "https://fedlex.data.admin.ch/eli/oe/2008/1/de",
+          "https://fedlex.data.admin.ch/eli/oe/2008/1/fr"
+        ]
+      },
+      "attributes": {
+        "order": {
+          "xsd:int": 0
+        }
+      }
+    },
+    {
       "uri": "https://fedlex.data.admin.ch/eli/collection/oc/2008/47",
       "type": [
         "Memorial",
@@ -202,36 +205,6 @@
         "Concept",
         "LegalTaxonomy"
       ]
-    },
-    {
-      "uri": "https://fedlex.data.admin.ch/eli/oe/2008/1/de",
-      "type": "Expression",
-      "references": {
-        "language": "http://publications.europa.eu/resource/authority/language/DEU",
-        "isEmbodiedBy": [
-          "https://fedlex.data.admin.ch/eli/oe/2008/1/de/pdf"
-        ]
-      },
-      "attributes": {
-        "title": {
-          "xsd:string": ""
-        }
-      }
-    },
-    {
-      "uri": "https://fedlex.data.admin.ch/eli/oe/2008/1/fr",
-      "type": "Expression",
-      "references": {
-        "language": "http://publications.europa.eu/resource/authority/language/FRA",
-        "isEmbodiedBy": [
-          "https://fedlex.data.admin.ch/eli/oe/2008/1/fr/pdf"
-        ]
-      },
-      "attributes": {
-        "title": {
-          "xsd:string": ""
-        }
-      }
     },
     {
       "uri": "http://publications.europa.eu/resource/authority/language/DEU",
@@ -480,6 +453,43 @@
       }
     },
     {
+      "uri": "https://fedlex.data.admin.ch/eli/oe/2008/1/de",
+      "type": "Expression",
+      "references": {
+        "language": "http://publications.europa.eu/resource/authority/language/DEU",
+        "isEmbodiedBy": [
+          "https://fedlex.data.admin.ch/eli/oe/2008/1/de/pdf"
+        ]
+      },
+      "attributes": {
+        "title": {
+          "xsd:string": ""
+        }
+      }
+    },
+    {
+      "uri": "https://fedlex.data.admin.ch/eli/oe/2008/1/fr",
+      "type": "Expression",
+      "references": {
+        "language": "http://publications.europa.eu/resource/authority/language/FRA",
+        "isEmbodiedBy": [
+          "https://fedlex.data.admin.ch/eli/oe/2008/1/fr/pdf"
+        ]
+      },
+      "attributes": {
+        "title": {
+          "xsd:string": ""
+        }
+      }
+    },
+    {
+      "uri": "https://fedlex.data.admin.ch/vocabulary/legal-institution/2",
+      "type": [
+        "Concept",
+        "LegalInstitution"
+      ]
+    },
+    {
       "uri": "https://fedlex.data.admin.ch/eli/oe/2008/1/de/pdf",
       "type": "Manifestation",
       "attributes": {
@@ -508,13 +518,6 @@
           "rdfs:Resource": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/oe/2008/1/fr/pdf/fedlex-data-admin-ch-eli-oe-2008-1-fr-pdf.pdf"
         }
       }
-    },
-    {
-      "uri": "https://fedlex.data.admin.ch/vocabulary/legal-institution/2",
-      "type": [
-        "Concept",
-        "LegalInstitution"
-      ]
     }
   ],
   "facets": {
@@ -564,6 +567,12 @@
       "de": "FINMA-Gebühren- und Abgabenverordnung",
       "it": "Ordinanza sugli emolumenti e sulle tasse della FINMA",
       "fr": "Ordonnance sur les émoluments et les taxes de la FINMA"
+    },
+    "groupIdentifier": "https://fedlex.data.admin.ch/eli/oc/2008/749",
+    "publicationDate": {
+      "fr:date": "2008-11-25",
+      "it:date": "2008-11-25",
+      "de:date": "2008-11-25"
     }
   },
   "content_join_field": {
