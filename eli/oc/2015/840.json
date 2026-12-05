@@ -9,17 +9,6 @@
       "legalResourceGenre": {
         "rdfs:Resource": "https://fedlex.data.admin.ch/vocabulary/legal-resource-genre/100"
       },
-      "dateDocument": {
-        "xsd:date": "2015-11-18"
-      },
-      "created": {
-        "xsd:dateTime": [
-          "2015-12-14T23:00:00.000Z"
-        ]
-      },
-      "sequenceInTheYearOfPublication": {
-        "xsd:int": 840
-      },
       "dateEntryInForce": {
         "xsd:date": "2016-01-01"
       },
@@ -36,17 +25,31 @@
       },
       "publicationDate": {
         "xsd:date": "2015-12-15"
+      },
+      "legalResourceFamilyType": {
+        "rdfs:Resource": "https://fedlex.data.admin.ch/vocabulary/resource-family/oc"
+      },
+      "dateDocument": {
+        "xsd:date": "2015-11-18"
+      },
+      "created": {
+        "xsd:dateTime": [
+          "2015-12-14T23:00:00.000Z"
+        ]
+      },
+      "sequenceInTheYearOfPublication": {
+        "xsd:int": 840
       }
     },
     "references": {
       "responsibilityOf": "https://fedlex.data.admin.ch/vocabulary/legal-institution/34",
-      "workHasAnnex": [
-        "https://fedlex.data.admin.ch/eli/oe/2015/3"
-      ],
       "isRealizedBy": [
         "https://fedlex.data.admin.ch/eli/oc/2015/840/it",
         "https://fedlex.data.admin.ch/eli/oc/2015/840/fr",
         "https://fedlex.data.admin.ch/eli/oc/2015/840/de"
+      ],
+      "workHasAnnex": [
+        "https://fedlex.data.admin.ch/eli/oe/2015/3"
       ],
       "isPartOf": "https://fedlex.data.admin.ch/eli/collection/oc/2015/49",
       "classifiedByTaxonomyEntry": "https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/10162"
@@ -59,21 +62,6 @@
         "Concept",
         "LegalInstitution"
       ]
-    },
-    {
-      "uri": "https://fedlex.data.admin.ch/eli/oe/2015/3",
-      "type": "Work",
-      "references": {
-        "isRealizedBy": [
-          "https://fedlex.data.admin.ch/eli/oe/2015/3/de",
-          "https://fedlex.data.admin.ch/eli/oe/2015/3/fr"
-        ]
-      },
-      "attributes": {
-        "order": {
-          "xsd:int": 0
-        }
-      }
     },
     {
       "uri": "https://fedlex.data.admin.ch/eli/oc/2015/840/it",
@@ -190,6 +178,21 @@
       }
     },
     {
+      "uri": "https://fedlex.data.admin.ch/eli/oe/2015/3",
+      "type": "Work",
+      "references": {
+        "isRealizedBy": [
+          "https://fedlex.data.admin.ch/eli/oe/2015/3/de",
+          "https://fedlex.data.admin.ch/eli/oe/2015/3/fr"
+        ]
+      },
+      "attributes": {
+        "order": {
+          "xsd:int": 0
+        }
+      }
+    },
+    {
       "uri": "https://fedlex.data.admin.ch/eli/collection/oc/2015/49",
       "type": [
         "Memorial",
@@ -202,36 +205,6 @@
         "Concept",
         "LegalTaxonomy"
       ]
-    },
-    {
-      "uri": "https://fedlex.data.admin.ch/eli/oe/2015/3/de",
-      "type": "Expression",
-      "references": {
-        "language": "http://publications.europa.eu/resource/authority/language/DEU",
-        "isEmbodiedBy": [
-          "https://fedlex.data.admin.ch/eli/oe/2015/3/de/pdf"
-        ]
-      },
-      "attributes": {
-        "title": {
-          "xsd:string": ""
-        }
-      }
-    },
-    {
-      "uri": "https://fedlex.data.admin.ch/eli/oe/2015/3/fr",
-      "type": "Expression",
-      "references": {
-        "language": "http://publications.europa.eu/resource/authority/language/FRA",
-        "isEmbodiedBy": [
-          "https://fedlex.data.admin.ch/eli/oe/2015/3/fr/pdf"
-        ]
-      },
-      "attributes": {
-        "title": {
-          "xsd:string": ""
-        }
-      }
     },
     {
       "uri": "http://publications.europa.eu/resource/authority/language/ITA",
@@ -480,6 +453,43 @@
       }
     },
     {
+      "uri": "https://fedlex.data.admin.ch/eli/oe/2015/3/de",
+      "type": "Expression",
+      "references": {
+        "language": "http://publications.europa.eu/resource/authority/language/DEU",
+        "isEmbodiedBy": [
+          "https://fedlex.data.admin.ch/eli/oe/2015/3/de/pdf"
+        ]
+      },
+      "attributes": {
+        "title": {
+          "xsd:string": ""
+        }
+      }
+    },
+    {
+      "uri": "https://fedlex.data.admin.ch/eli/oe/2015/3/fr",
+      "type": "Expression",
+      "references": {
+        "language": "http://publications.europa.eu/resource/authority/language/FRA",
+        "isEmbodiedBy": [
+          "https://fedlex.data.admin.ch/eli/oe/2015/3/fr/pdf"
+        ]
+      },
+      "attributes": {
+        "title": {
+          "xsd:string": ""
+        }
+      }
+    },
+    {
+      "uri": "https://fedlex.data.admin.ch/vocabulary/legal-institution/2",
+      "type": [
+        "Concept",
+        "LegalInstitution"
+      ]
+    },
+    {
       "uri": "https://fedlex.data.admin.ch/eli/oe/2015/3/de/pdf",
       "type": "Manifestation",
       "references": {
@@ -516,13 +526,6 @@
           "rdfs:Resource": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/oe/2015/3/fr/pdf/fedlex-data-admin-ch-eli-oe-2015-3-fr-pdf.pdf"
         }
       }
-    },
-    {
-      "uri": "https://fedlex.data.admin.ch/vocabulary/legal-institution/2",
-      "type": [
-        "Concept",
-        "LegalInstitution"
-      ]
     },
     {
       "uri": "https://fedlex.data.admin.ch/vocabulary/legal-institution/262",
@@ -579,6 +582,12 @@
       "de": "Krankenversicherungsaufsichtsverordnung",
       "it": "Ordinanza sulla vigilanza sull'assicurazione malattie",
       "fr": "Ordonnance sur la surveillance de l'assurance-maladie"
+    },
+    "groupIdentifier": "https://fedlex.data.admin.ch/eli/oc/2015/840",
+    "publicationDate": {
+      "fr:date": "2015-12-15",
+      "it:date": "2015-12-15",
+      "de:date": "2015-12-15"
     }
   },
   "content_join_field": {
