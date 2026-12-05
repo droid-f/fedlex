@@ -9,17 +9,6 @@
       "legalResourceGenre": {
         "rdfs:Resource": "https://fedlex.data.admin.ch/vocabulary/legal-resource-genre/100"
       },
-      "dateDocument": {
-        "xsd:date": "2014-11-05"
-      },
-      "created": {
-        "xsd:dateTime": [
-          "2014-12-01T23:00:00.000Z"
-        ]
-      },
-      "sequenceInTheYearOfPublication": {
-        "xsd:int": 708
-      },
       "dateEntryInForce": {
         "xsd:date": "2015-01-01"
       },
@@ -36,17 +25,31 @@
       },
       "publicationDate": {
         "xsd:date": "2014-12-02"
+      },
+      "legalResourceFamilyType": {
+        "rdfs:Resource": "https://fedlex.data.admin.ch/vocabulary/resource-family/oc"
+      },
+      "dateDocument": {
+        "xsd:date": "2014-11-05"
+      },
+      "created": {
+        "xsd:dateTime": [
+          "2014-12-01T23:00:00.000Z"
+        ]
+      },
+      "sequenceInTheYearOfPublication": {
+        "xsd:int": 708
       }
     },
     "references": {
       "responsibilityOf": "https://fedlex.data.admin.ch/vocabulary/legal-institution/11",
-      "workHasAnnex": [
-        "https://fedlex.data.admin.ch/eli/oe/2014/1"
-      ],
       "isRealizedBy": [
         "https://fedlex.data.admin.ch/eli/oc/2014/708/fr",
         "https://fedlex.data.admin.ch/eli/oc/2014/708/it",
         "https://fedlex.data.admin.ch/eli/oc/2014/708/de"
+      ],
+      "workHasAnnex": [
+        "https://fedlex.data.admin.ch/eli/oe/2014/1"
       ],
       "isPartOf": "https://fedlex.data.admin.ch/eli/collection/oc/2014/47",
       "classifiedByTaxonomyEntry": "https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11621"
@@ -59,21 +62,6 @@
         "Concept",
         "LegalInstitution"
       ]
-    },
-    {
-      "uri": "https://fedlex.data.admin.ch/eli/oe/2014/1",
-      "type": "Work",
-      "references": {
-        "isRealizedBy": [
-          "https://fedlex.data.admin.ch/eli/oe/2014/1/de",
-          "https://fedlex.data.admin.ch/eli/oe/2014/1/fr"
-        ]
-      },
-      "attributes": {
-        "order": {
-          "xsd:int": 0
-        }
-      }
     },
     {
       "uri": "https://fedlex.data.admin.ch/eli/oc/2014/708/fr",
@@ -181,6 +169,21 @@
       }
     },
     {
+      "uri": "https://fedlex.data.admin.ch/eli/oe/2014/1",
+      "type": "Work",
+      "references": {
+        "isRealizedBy": [
+          "https://fedlex.data.admin.ch/eli/oe/2014/1/de",
+          "https://fedlex.data.admin.ch/eli/oe/2014/1/fr"
+        ]
+      },
+      "attributes": {
+        "order": {
+          "xsd:int": 0
+        }
+      }
+    },
+    {
       "uri": "https://fedlex.data.admin.ch/eli/collection/oc/2014/47",
       "type": [
         "Memorial",
@@ -193,36 +196,6 @@
         "Concept",
         "LegalTaxonomy"
       ]
-    },
-    {
-      "uri": "https://fedlex.data.admin.ch/eli/oe/2014/1/de",
-      "type": "Expression",
-      "references": {
-        "language": "http://publications.europa.eu/resource/authority/language/DEU",
-        "isEmbodiedBy": [
-          "https://fedlex.data.admin.ch/eli/oe/2014/1/de/pdf"
-        ]
-      },
-      "attributes": {
-        "title": {
-          "xsd:string": ""
-        }
-      }
-    },
-    {
-      "uri": "https://fedlex.data.admin.ch/eli/oe/2014/1/fr",
-      "type": "Expression",
-      "references": {
-        "language": "http://publications.europa.eu/resource/authority/language/FRA",
-        "isEmbodiedBy": [
-          "https://fedlex.data.admin.ch/eli/oe/2014/1/fr/pdf"
-        ]
-      },
-      "attributes": {
-        "title": {
-          "xsd:string": ""
-        }
-      }
     },
     {
       "uri": "http://publications.europa.eu/resource/authority/language/FRA",
@@ -471,6 +444,43 @@
       }
     },
     {
+      "uri": "https://fedlex.data.admin.ch/eli/oe/2014/1/de",
+      "type": "Expression",
+      "references": {
+        "language": "http://publications.europa.eu/resource/authority/language/DEU",
+        "isEmbodiedBy": [
+          "https://fedlex.data.admin.ch/eli/oe/2014/1/de/pdf"
+        ]
+      },
+      "attributes": {
+        "title": {
+          "xsd:string": ""
+        }
+      }
+    },
+    {
+      "uri": "https://fedlex.data.admin.ch/eli/oe/2014/1/fr",
+      "type": "Expression",
+      "references": {
+        "language": "http://publications.europa.eu/resource/authority/language/FRA",
+        "isEmbodiedBy": [
+          "https://fedlex.data.admin.ch/eli/oe/2014/1/fr/pdf"
+        ]
+      },
+      "attributes": {
+        "title": {
+          "xsd:string": ""
+        }
+      }
+    },
+    {
+      "uri": "https://fedlex.data.admin.ch/vocabulary/legal-institution/2",
+      "type": [
+        "Concept",
+        "LegalInstitution"
+      ]
+    },
+    {
       "uri": "https://fedlex.data.admin.ch/eli/oe/2014/1/de/pdf",
       "type": "Manifestation",
       "attributes": {
@@ -499,13 +509,6 @@
           "rdfs:Resource": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/oe/2014/1/fr/pdf/fedlex-data-admin-ch-eli-oe-2014-1-fr-pdf.pdf"
         }
       }
-    },
-    {
-      "uri": "https://fedlex.data.admin.ch/vocabulary/legal-institution/2",
-      "type": [
-        "Concept",
-        "LegalInstitution"
-      ]
     }
   ],
   "facets": {
@@ -550,6 +553,12 @@
     "theme": {
       "themeId": "9",
       "themeUri": "https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/10385"
+    },
+    "groupIdentifier": "https://fedlex.data.admin.ch/eli/oc/2014/708",
+    "publicationDate": {
+      "fr:date": "2014-12-02",
+      "it:date": "2014-12-02",
+      "de:date": "2014-12-02"
     }
   },
   "content_join_field": {
