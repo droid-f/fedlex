@@ -9,17 +9,6 @@
       "legalResourceGenre": {
         "rdfs:Resource": "https://fedlex.data.admin.ch/vocabulary/legal-resource-genre/900"
       },
-      "dateDocument": {
-        "xsd:date": "2023-11-23"
-      },
-      "created": {
-        "xsd:dateTime": [
-          "2024-02-05T07:29:35.568Z"
-        ]
-      },
-      "sequenceInTheYearOfPublication": {
-        "xsd:int": 251
-      },
       "dateEntryInForce": {
         "xsd:date": "2024-01-01"
       },
@@ -36,18 +25,32 @@
       },
       "publicationDate": {
         "xsd:date": "2024-02-05"
+      },
+      "legalResourceFamilyType": {
+        "rdfs:Resource": "https://fedlex.data.admin.ch/vocabulary/resource-family/fga"
+      },
+      "dateDocument": {
+        "xsd:date": "2023-11-23"
+      },
+      "created": {
+        "xsd:dateTime": [
+          "2024-02-05T07:29:35.568Z"
+        ]
+      },
+      "sequenceInTheYearOfPublication": {
+        "xsd:int": 251
       }
     },
     "references": {
       "legalResourcePublicationCompleteness": "https://fedlex.data.admin.ch/vocabulary/publication-completeness/by-reference",
       "responsibilityOf": "https://fedlex.data.admin.ch/vocabulary/legal-institution/29",
-      "workHasAnnex": [
-        "https://fedlex.data.admin.ch/eli/fgae/2024/8"
-      ],
       "isRealizedBy": [
         "https://fedlex.data.admin.ch/eli/fga/2024/251/de",
         "https://fedlex.data.admin.ch/eli/fga/2024/251/it",
         "https://fedlex.data.admin.ch/eli/fga/2024/251/fr"
+      ],
+      "workHasAnnex": [
+        "https://fedlex.data.admin.ch/eli/fgae/2024/8"
       ],
       "isPartOf": "https://fedlex.data.admin.ch/eli/collection/fga/2024/24"
     }
@@ -66,22 +69,6 @@
         "Concept",
         "LegalInstitution"
       ]
-    },
-    {
-      "uri": "https://fedlex.data.admin.ch/eli/fgae/2024/8",
-      "type": "Work",
-      "references": {
-        "isRealizedBy": [
-          "https://fedlex.data.admin.ch/eli/fgae/2024/8/it",
-          "https://fedlex.data.admin.ch/eli/fgae/2024/8/de",
-          "https://fedlex.data.admin.ch/eli/fgae/2024/8/fr"
-        ]
-      },
-      "attributes": {
-        "order": {
-          "xsd:int": 0
-        }
-      }
     },
     {
       "uri": "https://fedlex.data.admin.ch/eli/fga/2024/251/de",
@@ -106,8 +93,8 @@
       "references": {
         "language": "http://publications.europa.eu/resource/authority/language/DEU",
         "isEmbodiedBy": [
-          "https://fedlex.data.admin.ch/eli/fga/2024/251/de/pdf-a",
           "https://fedlex.data.admin.ch/eli/fga/2024/251/de/docx",
+          "https://fedlex.data.admin.ch/eli/fga/2024/251/de/pdf-a",
           "https://fedlex.data.admin.ch/eli/fga/2024/251/de/html",
           "https://fedlex.data.admin.ch/eli/fga/2024/251/de/xml",
           "https://fedlex.data.admin.ch/eli/fga/2024/251/de/docx-an"
@@ -177,6 +164,22 @@
       }
     },
     {
+      "uri": "https://fedlex.data.admin.ch/eli/fgae/2024/8",
+      "type": "Work",
+      "references": {
+        "isRealizedBy": [
+          "https://fedlex.data.admin.ch/eli/fgae/2024/8/it",
+          "https://fedlex.data.admin.ch/eli/fgae/2024/8/de",
+          "https://fedlex.data.admin.ch/eli/fgae/2024/8/fr"
+        ]
+      },
+      "attributes": {
+        "order": {
+          "xsd:int": 0
+        }
+      }
+    },
+    {
       "uri": "https://fedlex.data.admin.ch/eli/collection/fga/2024/24",
       "type": [
         "Memorial",
@@ -184,50 +187,29 @@
       ]
     },
     {
-      "uri": "https://fedlex.data.admin.ch/eli/fgae/2024/8/it",
-      "type": "Expression",
-      "references": {
-        "language": "http://publications.europa.eu/resource/authority/language/ITA"
-      },
-      "attributes": {
-        "title": {
-          "xsd:string": ""
-        }
-      }
-    },
-    {
-      "uri": "https://fedlex.data.admin.ch/eli/fgae/2024/8/de",
-      "type": "Expression",
-      "references": {
-        "language": "http://publications.europa.eu/resource/authority/language/DEU",
-        "isEmbodiedBy": [
-          "https://fedlex.data.admin.ch/eli/fgae/2024/8/de/pdf-a"
-        ]
-      },
-      "attributes": {
-        "title": {
-          "xsd:string": "Anschlussvertrag (Stand 1. Januar 2020) für das Vorsorgewerk der Eidg. Revisionsaufsichtsbehörde"
-        }
-      }
-    },
-    {
-      "uri": "https://fedlex.data.admin.ch/eli/fgae/2024/8/fr",
-      "type": "Expression",
-      "references": {
-        "language": "http://publications.europa.eu/resource/authority/language/FRA"
-      },
-      "attributes": {
-        "title": {
-          "xsd:string": ""
-        }
-      }
-    },
-    {
       "uri": "http://publications.europa.eu/resource/authority/language/DEU",
       "type": [
         "Concept",
         "Language"
       ]
+    },
+    {
+      "uri": "https://fedlex.data.admin.ch/eli/fga/2024/251/de/docx",
+      "type": "Manifestation",
+      "attributes": {
+        "format": {
+          "rdfs:Resource": "http://publications.europa.eu/resource/authority/file-type/DOCX"
+        },
+        "isExemplifiedByPrivate": {
+          "rdfs:Resource": "https://intranet.fedlex.admin.ch/casematesbo/filestore/fedlex.data.admin.ch/eli/fga/2024/251/de/docx/fedlex-data-admin-ch-eli-fga-2024-251-de-docx.docx"
+        },
+        "userFormat": {
+          "rdfs:Resource": "https://fedlex.data.admin.ch/vocabulary/user-format/docx"
+        },
+        "isExemplifiedBy": {
+          "rdfs:Resource": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2024/251/de/docx/fedlex-data-admin-ch-eli-fga-2024-251-de-docx.docx"
+        }
+      }
     },
     {
       "uri": "https://fedlex.data.admin.ch/eli/fga/2024/251/de/pdf-a",
@@ -249,24 +231,6 @@
         },
         "isExemplifiedBy": {
           "rdfs:Resource": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2024/251/de/pdf-a/fedlex-data-admin-ch-eli-fga-2024-251-de-pdf-a.pdf"
-        }
-      }
-    },
-    {
-      "uri": "https://fedlex.data.admin.ch/eli/fga/2024/251/de/docx",
-      "type": "Manifestation",
-      "attributes": {
-        "format": {
-          "rdfs:Resource": "http://publications.europa.eu/resource/authority/file-type/DOCX"
-        },
-        "isExemplifiedByPrivate": {
-          "rdfs:Resource": "https://intranet.fedlex.admin.ch/casematesbo/filestore/fedlex.data.admin.ch/eli/fga/2024/251/de/docx/fedlex-data-admin-ch-eli-fga-2024-251-de-docx.docx"
-        },
-        "userFormat": {
-          "rdfs:Resource": "https://fedlex.data.admin.ch/vocabulary/user-format/docx"
-        },
-        "isExemplifiedBy": {
-          "rdfs:Resource": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2024/251/de/docx/fedlex-data-admin-ch-eli-fga-2024-251-de-docx.docx"
         }
       }
     },
@@ -523,6 +487,52 @@
       }
     },
     {
+      "uri": "https://fedlex.data.admin.ch/eli/fgae/2024/8/it",
+      "type": "Expression",
+      "references": {
+        "language": "http://publications.europa.eu/resource/authority/language/ITA"
+      },
+      "attributes": {
+        "title": {
+          "xsd:string": ""
+        }
+      }
+    },
+    {
+      "uri": "https://fedlex.data.admin.ch/eli/fgae/2024/8/de",
+      "type": "Expression",
+      "references": {
+        "language": "http://publications.europa.eu/resource/authority/language/DEU",
+        "isEmbodiedBy": [
+          "https://fedlex.data.admin.ch/eli/fgae/2024/8/de/pdf-a"
+        ]
+      },
+      "attributes": {
+        "title": {
+          "xsd:string": "Anschlussvertrag (Stand 1. Januar 2020) für das Vorsorgewerk der Eidg. Revisionsaufsichtsbehörde"
+        }
+      }
+    },
+    {
+      "uri": "https://fedlex.data.admin.ch/eli/fgae/2024/8/fr",
+      "type": "Expression",
+      "references": {
+        "language": "http://publications.europa.eu/resource/authority/language/FRA"
+      },
+      "attributes": {
+        "title": {
+          "xsd:string": ""
+        }
+      }
+    },
+    {
+      "uri": "https://fedlex.data.admin.ch/vocabulary/legal-institution/262",
+      "type": [
+        "Concept",
+        "LegalInstitution"
+      ]
+    },
+    {
       "uri": "https://fedlex.data.admin.ch/eli/fgae/2024/8/de/pdf-a",
       "type": "Manifestation",
       "references": {
@@ -540,13 +550,6 @@
           "rdfs:Resource": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/fgae/2024/8/de/pdf-a/fedlex-data-admin-ch-eli-fgae-2024-8-de-pdf-a.pdf"
         }
       }
-    },
-    {
-      "uri": "https://fedlex.data.admin.ch/vocabulary/legal-institution/262",
-      "type": [
-        "Concept",
-        "LegalInstitution"
-      ]
     }
   ],
   "facets": {
@@ -569,6 +572,12 @@
       "de": "Anschlussvertrag vom 20. November 2007 für das Vorsorgewerk der Eidgenössischen Revisionsaufsichtsbehörde (RAB)",
       "it": "Contratto d’affiliazione del 20 novembre 2007 alla Cassa di previdenza dell’Autorità federale di sorveglianza dei revisori (ASR)",
       "fr": "Contrat d’affiliation du 20 novembre 2007 à la Caisse de prévoyance de l’Autorité fédérale de surveillance en matière de révision (ASR)"
+    },
+    "groupIdentifier": "https://fedlex.data.admin.ch/eli/fga/2024/251",
+    "publicationDate": {
+      "fr:date": "2024-02-05",
+      "it:date": "2024-02-05",
+      "de:date": "2024-02-05"
     },
     "explanatoryReportListPerLanguage": {
       "de": false,
