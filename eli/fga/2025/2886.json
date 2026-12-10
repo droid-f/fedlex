@@ -9,6 +9,9 @@
       "legalResourceGenre": {
         "rdfs:Resource": "https://fedlex.data.admin.ch/vocabulary/legal-resource-genre/900"
       },
+      "timeEntryInForce": {
+        "xsd:time": "00:00:00"
+      },
       "modified": {
         "xsd:dateTime": [
           "2025-10-07T04:04:54.887Z"
@@ -36,6 +39,9 @@
       },
       "sequenceInTheYearOfPublication": {
         "xsd:int": 2886
+      },
+      "retroactiveEntryInForce": {
+        "xsd:boolean": false
       }
     },
     "references": {
@@ -163,7 +169,28 @@
       "type": [
         "Memorial",
         "Work"
-      ]
+      ],
+      "attributes": {
+        "memorialNumber": {
+          "xsd:int": 192
+        },
+        "isMemberOf": {
+          "rdfs:Resource": "https://fedlex.data.admin.ch/eli/collection/fga/2025"
+        },
+        "memorialYear": {
+          "xsd:int": 2025
+        },
+        "publicationDate": {
+          "xsd:date": "2025-10-07"
+        }
+      },
+      "references": {
+        "isRealizedBy": [
+          "https://fedlex.data.admin.ch/eli/collection/fga/2025/192/it",
+          "https://fedlex.data.admin.ch/eli/collection/fga/2025/192/fr",
+          "https://fedlex.data.admin.ch/eli/collection/fga/2025/192/de"
+        ]
+      }
     },
     {
       "uri": "https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4715",
@@ -200,6 +227,10 @@
     {
       "uri": "https://fedlex.data.admin.ch/eli/fga/2025/2886/it/docx",
       "type": "Manifestation",
+      "references": {
+        "rightsHolder": "https://fedlex.data.admin.ch/vocabulary/legal-institution/262",
+        "publisher": "https://fedlex.data.admin.ch/vocabulary/legal-institution/262"
+      },
       "attributes": {
         "format": {
           "rdfs:Resource": "http://publications.europa.eu/resource/authority/file-type/DOCX"
@@ -341,6 +372,10 @@
     {
       "uri": "https://fedlex.data.admin.ch/eli/fga/2025/2886/de/docx",
       "type": "Manifestation",
+      "references": {
+        "rightsHolder": "https://fedlex.data.admin.ch/vocabulary/legal-institution/262",
+        "publisher": "https://fedlex.data.admin.ch/vocabulary/legal-institution/262"
+      },
       "attributes": {
         "format": {
           "rdfs:Resource": "http://publications.europa.eu/resource/authority/file-type/DOCX"
@@ -405,6 +440,10 @@
     {
       "uri": "https://fedlex.data.admin.ch/eli/fga/2025/2886/fr/docx",
       "type": "Manifestation",
+      "references": {
+        "rightsHolder": "https://fedlex.data.admin.ch/vocabulary/legal-institution/262",
+        "publisher": "https://fedlex.data.admin.ch/vocabulary/legal-institution/262"
+      },
       "attributes": {
         "format": {
           "rdfs:Resource": "http://publications.europa.eu/resource/authority/file-type/DOCX"
@@ -473,6 +512,42 @@
       }
     },
     {
+      "uri": "https://fedlex.data.admin.ch/eli/collection/fga/2025/192/it",
+      "type": "Expression",
+      "references": {
+        "language": "http://publications.europa.eu/resource/authority/language/ITA"
+      },
+      "attributes": {
+        "title": {
+          "xsd:string": ""
+        }
+      }
+    },
+    {
+      "uri": "https://fedlex.data.admin.ch/eli/collection/fga/2025/192/fr",
+      "type": "Expression",
+      "references": {
+        "language": "http://publications.europa.eu/resource/authority/language/FRA"
+      },
+      "attributes": {
+        "title": {
+          "xsd:string": ""
+        }
+      }
+    },
+    {
+      "uri": "https://fedlex.data.admin.ch/eli/collection/fga/2025/192/de",
+      "type": "Expression",
+      "references": {
+        "language": "http://publications.europa.eu/resource/authority/language/DEU"
+      },
+      "attributes": {
+        "title": {
+          "xsd:string": ""
+        }
+      }
+    },
+    {
       "uri": "https://fedlex.data.admin.ch/vocabulary/legal-institution/262",
       "type": [
         "Concept",
@@ -512,7 +587,7 @@
         "24.063"
       ]
     },
-    "modified": "2025-10-07T06:04:15.548+02:00",
+    "modified": "2026-12-10T10:50:24.263294",
     "theme": {
       "themeId": "1",
       "themeUri": "https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4713"
