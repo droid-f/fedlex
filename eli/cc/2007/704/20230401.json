@@ -11,6 +11,9 @@
           "2023-01-19T00:06:23.682Z"
         ]
       },
+      "dateEndApplicability": {
+        "xsd:date": "2027-06-30"
+      },
       "modified": {
         "xsd:dateTime": [
           "2023-01-19T00:06:23.682Z"
@@ -39,40 +42,47 @@
       "uri": "https://fedlex.data.admin.ch/eli/cc/2007/704/20230401/fr",
       "type": "Expression",
       "references": {
+        "language": "http://publications.europa.eu/resource/authority/language/FRA",
         "isEmbodiedBy": [
           "https://fedlex.data.admin.ch/eli/cc/2007/704/20230401/fr/xml",
           "https://fedlex.data.admin.ch/eli/cc/2007/704/20230401/fr/html",
-          "https://fedlex.data.admin.ch/eli/cc/2007/704/20230401/fr/pdf-a",
-          "https://fedlex.data.admin.ch/eli/cc/2007/704/20230401/fr/docx"
-        ],
-        "language": "http://publications.europa.eu/resource/authority/language/FRA"
+          "https://fedlex.data.admin.ch/eli/cc/2007/704/20230401/fr/docx",
+          "https://fedlex.data.admin.ch/eli/cc/2007/704/20230401/fr/pdf-a"
+        ]
       }
     },
     {
       "uri": "https://fedlex.data.admin.ch/eli/cc/2007/704/20230401/it",
       "type": "Expression",
       "references": {
+        "language": "http://publications.europa.eu/resource/authority/language/ITA",
         "isEmbodiedBy": [
           "https://fedlex.data.admin.ch/eli/cc/2007/704/20230401/it/html",
           "https://fedlex.data.admin.ch/eli/cc/2007/704/20230401/it/pdf-a",
           "https://fedlex.data.admin.ch/eli/cc/2007/704/20230401/it/docx",
           "https://fedlex.data.admin.ch/eli/cc/2007/704/20230401/it/xml"
-        ],
-        "language": "http://publications.europa.eu/resource/authority/language/ITA"
+        ]
       }
     },
     {
       "uri": "https://fedlex.data.admin.ch/eli/cc/2007/704/20230401/de",
       "type": "Expression",
       "references": {
+        "language": "http://publications.europa.eu/resource/authority/language/DEU",
         "isEmbodiedBy": [
           "https://fedlex.data.admin.ch/eli/cc/2007/704/20230401/de/pdf-a",
           "https://fedlex.data.admin.ch/eli/cc/2007/704/20230401/de/html",
           "https://fedlex.data.admin.ch/eli/cc/2007/704/20230401/de/docx",
           "https://fedlex.data.admin.ch/eli/cc/2007/704/20230401/de/xml"
-        ],
-        "language": "http://publications.europa.eu/resource/authority/language/DEU"
+        ]
       }
+    },
+    {
+      "uri": "http://publications.europa.eu/resource/authority/language/FRA",
+      "type": [
+        "Concept",
+        "Language"
+      ]
     },
     {
       "uri": "https://fedlex.data.admin.ch/eli/cc/2007/704/20230401/fr/xml",
@@ -143,32 +153,6 @@
       }
     },
     {
-      "uri": "https://fedlex.data.admin.ch/eli/cc/2007/704/20230401/fr/pdf-a",
-      "type": "Manifestation",
-      "attributes": {
-        "manifestationNotToBePrinted": {
-          "xsd:boolean": true
-        },
-        "format": {
-          "rdfs:Resource": "http://publications.europa.eu/resource/authority/file-type/PDF"
-        },
-        "isExemplifiedByPrivate": {
-          "rdfs:Resource": "https://intranet.fedlex.admin.ch/casematesbo/filestore/fedlex.data.admin.ch/eli/cc/2007/704/20230401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-704-20230401-fr-pdf-a.pdf"
-        },
-        "userFormat": {
-          "rdfs:Resource": "https://fedlex.data.admin.ch/vocabulary/user-format/pdf-a"
-        },
-        "numberOfPages": {
-          "xsd:int": [
-            16
-          ]
-        },
-        "isExemplifiedBy": {
-          "rdfs:Resource": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/704/20230401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-704-20230401-fr-pdf-a.pdf"
-        }
-      }
-    },
-    {
       "uri": "https://fedlex.data.admin.ch/eli/cc/2007/704/20230401/fr/docx",
       "type": "Manifestation",
       "attributes": {
@@ -197,7 +181,30 @@
       }
     },
     {
-      "uri": "http://publications.europa.eu/resource/authority/language/FRA",
+      "uri": "https://fedlex.data.admin.ch/eli/cc/2007/704/20230401/fr/pdf-a",
+      "type": "Manifestation",
+      "attributes": {
+        "format": {
+          "rdfs:Resource": "http://publications.europa.eu/resource/authority/file-type/PDF"
+        },
+        "isExemplifiedByPrivate": {
+          "rdfs:Resource": "https://intranet.fedlex.admin.ch/casematesbo/filestore/fedlex.data.admin.ch/eli/cc/2007/704/20230401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-704-20230401-fr-pdf-a.pdf"
+        },
+        "userFormat": {
+          "rdfs:Resource": "https://fedlex.data.admin.ch/vocabulary/user-format/pdf-a"
+        },
+        "numberOfPages": {
+          "xsd:int": [
+            16
+          ]
+        },
+        "isExemplifiedBy": {
+          "rdfs:Resource": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/704/20230401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-704-20230401-fr-pdf-a.pdf"
+        }
+      }
+    },
+    {
+      "uri": "http://publications.europa.eu/resource/authority/language/ITA",
       "type": [
         "Concept",
         "Language"
@@ -241,9 +248,6 @@
       "uri": "https://fedlex.data.admin.ch/eli/cc/2007/704/20230401/it/pdf-a",
       "type": "Manifestation",
       "attributes": {
-        "manifestationNotToBePrinted": {
-          "xsd:boolean": true
-        },
         "format": {
           "rdfs:Resource": "http://publications.europa.eu/resource/authority/file-type/PDF"
         },
@@ -326,7 +330,7 @@
       }
     },
     {
-      "uri": "http://publications.europa.eu/resource/authority/language/ITA",
+      "uri": "http://publications.europa.eu/resource/authority/language/DEU",
       "type": [
         "Concept",
         "Language"
@@ -336,9 +340,6 @@
       "uri": "https://fedlex.data.admin.ch/eli/cc/2007/704/20230401/de/pdf-a",
       "type": "Manifestation",
       "attributes": {
-        "manifestationNotToBePrinted": {
-          "xsd:boolean": true
-        },
         "format": {
           "rdfs:Resource": "http://publications.europa.eu/resource/authority/file-type/PDF"
         },
@@ -406,9 +407,6 @@
       "uri": "https://fedlex.data.admin.ch/eli/cc/2007/704/20230401/de/docx",
       "type": "Manifestation",
       "attributes": {
-        "manifestationNotToBePrinted": {
-          "xsd:boolean": true
-        },
         "format": {
           "rdfs:Resource": "http://publications.europa.eu/resource/authority/file-type/DOCX"
         },
@@ -468,13 +466,6 @@
           "rdfs:Resource": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/704/20230401/de/xml/fedlex-data-admin-ch-eli-cc-2007-704-20230401-de-xml-4.xml"
         }
       }
-    },
-    {
-      "uri": "http://publications.europa.eu/resource/authority/language/DEU",
-      "type": [
-        "Concept",
-        "Language"
-      ]
     }
   ],
   "facets": {
@@ -603,16 +594,7 @@
         "language": [
           "http://publications.europa.eu/resource/authority/language/DEU"
         ],
-        "impactType": "https://fedlex.data.admin.ch/vocabulary/impact-type/1",
-        "historicalImpact": false
-      },
-      {
-        "impactDate": "2023-04-01",
-        "informationSource": "https://fedlex.data.admin.ch/vocabulary/information-source/data-from-legiconso",
-        "fromAct": "https://fedlex.data.admin.ch/eli/oc/2022/408",
-        "language": [
-          "http://publications.europa.eu/resource/authority/language/FRA"
-        ],
+        "historicalImpactForLanguage": false,
         "impactType": "https://fedlex.data.admin.ch/vocabulary/impact-type/1",
         "historicalImpact": false
       },
@@ -623,10 +605,23 @@
         "language": [
           "http://publications.europa.eu/resource/authority/language/ITA"
         ],
+        "historicalImpactForLanguage": false,
+        "impactType": "https://fedlex.data.admin.ch/vocabulary/impact-type/1",
+        "historicalImpact": false
+      },
+      {
+        "impactDate": "2023-04-01",
+        "informationSource": "https://fedlex.data.admin.ch/vocabulary/information-source/data-from-legiconso",
+        "fromAct": "https://fedlex.data.admin.ch/eli/oc/2022/408",
+        "language": [
+          "http://publications.europa.eu/resource/authority/language/FRA"
+        ],
+        "historicalImpactForLanguage": false,
         "impactType": "https://fedlex.data.admin.ch/vocabulary/impact-type/1",
         "historicalImpact": false
       }
     ],
+    "groupIdentifier": "https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/8671",
     "classifiedByTaxonomyEntryLabel": {
       "de": "SR 741.522",
       "fr": "RS 741.522",
