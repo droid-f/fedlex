@@ -9,10 +9,6 @@
       "treatyProcessHasResultingTreatyDocument": [
         "https://fedlex.data.admin.ch/eli/treaty/1234/18152/treatyDocument/1"
       ],
-      "treatyProcessHasTask": [
-        "https://fedlex.data.admin.ch/eli/treaty/1234/18152/TreatySignature/1",
-        "https://fedlex.data.admin.ch/eli/treaty/1234/18152/EntryIntoForce/1"
-      ],
       "euConventionDomain": "https://fedlex.data.admin.ch/vocabulary/eutext-subject-theme/14",
       "treatyType": "https://fedlex.data.admin.ch/vocabulary/treaty-type/3",
       "treatyPartyOrganisation": [
@@ -31,7 +27,7 @@
       },
       "modified": {
         "xsd:dateTime": [
-          "2021-01-11T11:29:08.387Z"
+          "2026-12-18T16:52:50.860Z"
         ]
       },
       "eventOrder": {
@@ -39,7 +35,7 @@
       },
       "created": {
         "xsd:dateTime": [
-          "2021-01-11T11:29:08.387Z"
+          "2026-12-18T16:52:50.838Z"
         ]
       },
       "titleTreaty": {
@@ -69,25 +65,6 @@
         "typeDocument": {
           "rdfs:Resource": "https://fedlex.data.admin.ch/vocabulary/resource-type/31"
         }
-      }
-    },
-    {
-      "uri": "https://fedlex.data.admin.ch/eli/treaty/1234/18152/TreatySignature/1",
-      "type": [
-        "Event",
-        "TaskForTreaty",
-        "TreatySignature"
-      ]
-    },
-    {
-      "uri": "https://fedlex.data.admin.ch/eli/treaty/1234/18152/EntryIntoForce/1",
-      "type": [
-        "EntryIntoForce",
-        "Event",
-        "TaskForTreaty"
-      ],
-      "references": {
-        "entryIntoForceFor": "https://fedlex.data.admin.ch/vocabulary/country/718"
       }
     },
     {
@@ -129,7 +106,7 @@
       },
       "attributes": {
         "eventOrder": {
-          "xsd:int": 1
+          "xsd:int": 2
         }
       }
     },
@@ -150,7 +127,7 @@
           "xsd:date": "2007-01-01"
         },
         "eventOrder": {
-          "xsd:int": 2
+          "xsd:int": 3
         }
       }
     },
@@ -173,13 +150,6 @@
       }
     },
     {
-      "uri": "https://fedlex.data.admin.ch/vocabulary/country/718",
-      "type": [
-        "Concept",
-        "Country"
-      ]
-    },
-    {
       "uri": "https://fedlex.data.admin.ch/vocabulary/international-actor/19",
       "type": [
         "Concept",
@@ -192,6 +162,7 @@
           "https://fedlex.data.admin.ch/eli/treaty/1234/18152/initiation/tp/19/3",
           "https://fedlex.data.admin.ch/eli/treaty/1234/18152/initiation/tp/19/2",
           "https://fedlex.data.admin.ch/eli/treaty/1234/18152/initiation/tp/19/6",
+          "https://fedlex.data.admin.ch/eli/treaty/1234/18152/Initiation/1",
           "https://fedlex.data.admin.ch/eli/treaty/1234/18152/initiation/tp/19/1"
         ]
       },
@@ -309,7 +280,7 @@
       },
       "attributes": {
         "eventOrder": {
-          "xsd:int": 5
+          "xsd:int": 6
         }
       }
     },
@@ -324,7 +295,7 @@
       },
       "attributes": {
         "eventOrder": {
-          "xsd:int": 4
+          "xsd:int": 5
         }
       }
     },
@@ -339,7 +310,7 @@
       },
       "attributes": {
         "eventOrder": {
-          "xsd:int": 3
+          "xsd:int": 4
         }
       }
     },
@@ -354,7 +325,7 @@
       },
       "attributes": {
         "eventOrder": {
-          "xsd:int": 2
+          "xsd:int": 3
         }
       }
     },
@@ -369,7 +340,22 @@
       },
       "attributes": {
         "eventOrder": {
-          "xsd:int": 6
+          "xsd:int": 7
+        }
+      }
+    },
+    {
+      "uri": "https://fedlex.data.admin.ch/eli/treaty/1234/18152/Initiation/1",
+      "type": [
+        "Event",
+        "Initiation"
+      ],
+      "references": {
+        "factor": "https://fedlex.data.admin.ch/eli/treaty/1234/18152/TreatyProcess/1"
+      },
+      "attributes": {
+        "eventOrder": {
+          "xsd:int": 1
         }
       }
     },
@@ -384,7 +370,7 @@
       },
       "attributes": {
         "eventOrder": {
-          "xsd:int": 1
+          "xsd:int": 2
         }
       }
     },
@@ -577,6 +563,35 @@
             ],
             "fr": [
               "2008/175/CE: Décision n° 1/2008 du comité statistique Communauté/Suisse du 14 février 2008 portant adoption de son règlement intérieur"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "uri": "https://fedlex.data.admin.ch/eli/treaty/1234/18152/TreatyProcess/1",
+      "type": [
+        "Event",
+        "TreatyProcess"
+      ],
+      "references": {
+        "treatyLegalResourceForOtherParty": "https://fedlex.data.admin.ch/eli/treaty/1234/18152/EULegalResource/1",
+        "treatyType": "https://fedlex.data.admin.ch/vocabulary/treaty-type/2"
+      },
+      "attributes": {
+        "treatyInForceDateForOurCountry": {
+          "xsd:date": "2026-10-27"
+        },
+        "titleTreaty": {
+          "rdf:langString": {
+            "de": [
+              "BESCHLUSS Nr. 1/2026 DES STATISTIKAUSSCHUSSES EUROPÄISCHE UNION/SCHWEIZ vom 27. Oktober 2026 zur Ersetzung von Anhang A des Abkommens zwischen der Europäischen Gemeinschaft und der Schweizerischen Eidgenossenschaft über die Zusammenarbeit im Bereich der Statistik [2026/2477]"
+            ],
+            "it": [
+              "Decisione n. 1/2026 del comitato statistico Unione europea/Svizzera, del 27 ottobre 2026, che sostituisce l'allegato A dell'accordo tra la Comunità europea e la Confederazione svizzera sulla cooperazione nel settore statistico [2026/2477]"
+            ],
+            "fr": [
+              "Décision No 1/2026 du comité statistique Union européenne/Suisse du 27 octobre 2026 remplaçant l’annexe A de l’accord entre la Communauté européenne et la Confédération suisse relatif à la coopération dans le domaine statistique [2026/2477]"
             ]
           }
         }
@@ -829,6 +844,19 @@
       }
     },
     {
+      "uri": "https://fedlex.data.admin.ch/eli/treaty/1234/18152/EULegalResource/1",
+      "type": [
+        "EULegalResource",
+        "LegalResource",
+        "Work"
+      ],
+      "attributes": {
+        "workIdDocument": {
+          "xsd:string": "22026D2477"
+        }
+      }
+    },
+    {
       "uri": "http://publications.europa.eu/resource/cellar/2461fc20-3ce5-11ea-ba6e-01aa75ed71a1",
       "type": [
         "EULegalResource",
@@ -873,7 +901,7 @@
   ],
   "facets": {
     "consolidationAbstractUri": "https://fedlex.data.admin.ch/eli/cc/2006/866",
-    "sortingDateTime": "2021-01-11T11:29:08.387087Z",
+    "sortingDateTime": "2026-12-18T16:52:50.860Z",
     "classifiedByTaxonomyEntryLabel_raw": "0.431.026.81",
     "classifiedByTaxonomyEntryLabel_sort": "000.431.026.810",
     "title": {
@@ -881,6 +909,7 @@
       "it": "Accordo del 26 ottobre 2004 tra la Confederazione Svizzera e la Comunità europea sulla cooperazione nel settore statistico ",
       "fr": "Accord du 26 octobre 2004 entre la Confédération suisse et la Communauté européenne relatif à la coopération dans le domaine statistique "
     },
+    "groupIdentifier": "https://fedlex.data.admin.ch/eli/treaty/1234/18152",
     "classifiedByTaxonomyEntryLabel": {
       "de": "SR 0.431.026.81",
       "fr": "RS 0.431.026.81",
