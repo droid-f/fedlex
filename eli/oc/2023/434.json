@@ -9,6 +9,9 @@
       "legalResourceGenre": {
         "rdfs:Resource": "https://fedlex.data.admin.ch/vocabulary/legal-resource-genre/900"
       },
+      "timeEntryInForce": {
+        "xsd:time": "00:00:00"
+      },
       "modified": {
         "xsd:dateTime": [
           "2023-07-31T11:21:18.021Z"
@@ -36,6 +39,9 @@
       },
       "sequenceInTheYearOfPublication": {
         "xsd:int": 434
+      },
+      "retroactiveEntryInForce": {
+        "xsd:boolean": false
       }
     },
     "references": {
@@ -159,7 +165,28 @@
       "type": [
         "Memorial",
         "Work"
-      ]
+      ],
+      "attributes": {
+        "memorialNumber": {
+          "xsd:int": 128
+        },
+        "isMemberOf": {
+          "rdfs:Resource": "https://fedlex.data.admin.ch/eli/collection/oc/2023"
+        },
+        "memorialYear": {
+          "xsd:int": 2023
+        },
+        "publicationDate": {
+          "xsd:date": "2023-07-31"
+        }
+      },
+      "references": {
+        "isRealizedBy": [
+          "https://fedlex.data.admin.ch/eli/collection/oc/2023/128/de",
+          "https://fedlex.data.admin.ch/eli/collection/oc/2023/128/fr",
+          "https://fedlex.data.admin.ch/eli/collection/oc/2023/128/it"
+        ]
+      }
     },
     {
       "uri": "http://publications.europa.eu/resource/authority/language/DEU",
@@ -236,6 +263,10 @@
     {
       "uri": "https://fedlex.data.admin.ch/eli/oc/2023/434/de/docx",
       "type": "Manifestation",
+      "references": {
+        "rightsHolder": "https://fedlex.data.admin.ch/vocabulary/legal-institution/262",
+        "publisher": "https://fedlex.data.admin.ch/vocabulary/legal-institution/262"
+      },
       "attributes": {
         "format": {
           "rdfs:Resource": "http://publications.europa.eu/resource/authority/file-type/DOCX"
@@ -373,6 +404,10 @@
     {
       "uri": "https://fedlex.data.admin.ch/eli/oc/2023/434/fr/docx",
       "type": "Manifestation",
+      "references": {
+        "rightsHolder": "https://fedlex.data.admin.ch/vocabulary/legal-institution/262",
+        "publisher": "https://fedlex.data.admin.ch/vocabulary/legal-institution/262"
+      },
       "attributes": {
         "format": {
           "rdfs:Resource": "http://publications.europa.eu/resource/authority/file-type/DOCX"
@@ -511,6 +546,10 @@
     {
       "uri": "https://fedlex.data.admin.ch/eli/oc/2023/434/it/docx",
       "type": "Manifestation",
+      "references": {
+        "rightsHolder": "https://fedlex.data.admin.ch/vocabulary/legal-institution/262",
+        "publisher": "https://fedlex.data.admin.ch/vocabulary/legal-institution/262"
+      },
       "attributes": {
         "format": {
           "rdfs:Resource": "http://publications.europa.eu/resource/authority/file-type/DOCX"
@@ -574,6 +613,49 @@
           "rdfs:Resource": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/oc/2023/434/it/pdf-a/fedlex-data-admin-ch-eli-oc-2023-434-it-pdf-a-1.pdf"
         }
       }
+    },
+    {
+      "uri": "https://fedlex.data.admin.ch/eli/collection/oc/2023/128/de",
+      "type": "Expression",
+      "references": {
+        "language": "http://publications.europa.eu/resource/authority/language/DEU"
+      },
+      "attributes": {
+        "title": {
+          "xsd:string": ""
+        }
+      }
+    },
+    {
+      "uri": "https://fedlex.data.admin.ch/eli/collection/oc/2023/128/fr",
+      "type": "Expression",
+      "references": {
+        "language": "http://publications.europa.eu/resource/authority/language/FRA"
+      },
+      "attributes": {
+        "title": {
+          "xsd:string": ""
+        }
+      }
+    },
+    {
+      "uri": "https://fedlex.data.admin.ch/eli/collection/oc/2023/128/it",
+      "type": "Expression",
+      "references": {
+        "language": "http://publications.europa.eu/resource/authority/language/ITA"
+      },
+      "attributes": {
+        "title": {
+          "xsd:string": ""
+        }
+      }
+    },
+    {
+      "uri": "https://fedlex.data.admin.ch/vocabulary/legal-institution/262",
+      "type": [
+        "Concept",
+        "LegalInstitution"
+      ]
     }
   ],
   "facets": {
@@ -596,7 +678,7 @@
       "http://publications.europa.eu/resource/authority/language/FRA": "RO 2023 434",
       "http://publications.europa.eu/resource/authority/language/ITA": "RU 2023 434"
     },
-    "modified": "2023-08-15T15:30:08.065718",
+    "modified": "2026-12-18T11:45:59.117509",
     "title": {
       "de": "Bundesbeschluss\tüber die Genehmigung des Übereinkommens Nr. 170 der Internationalen Arbeitsorganisation über Sicherheit bei der Verwendung chemischer Stoffe bei der Arbeit",
       "it": "Decreto federale che approva la Convenzione n. 170 dell’Organizzazione Internazionale del Lavoro concernente la sicurezza nell’utilizzazione dei prodotti chimici sul lavoro",
