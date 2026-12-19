@@ -9,8 +9,14 @@
       "legalResourceGenre": {
         "rdfs:Resource": "https://fedlex.data.admin.ch/vocabulary/legal-resource-genre/200"
       },
+      "dateEndApplicability": {
+        "xsd:date": "2026-12-31"
+      },
       "dateEntryInForce": {
         "xsd:date": "2025-12-01"
+      },
+      "timeEntryInForce": {
+        "xsd:time": "00:00:00"
       },
       "modified": {
         "xsd:dateTime": [
@@ -39,6 +45,9 @@
       },
       "sequenceInTheYearOfPublication": {
         "xsd:int": 709
+      },
+      "retroactiveEntryInForce": {
+        "xsd:boolean": false
       }
     },
     "references": {
@@ -163,7 +172,28 @@
       "type": [
         "Memorial",
         "Work"
-      ]
+      ],
+      "attributes": {
+        "memorialNumber": {
+          "xsd:int": 202
+        },
+        "isMemberOf": {
+          "rdfs:Resource": "https://fedlex.data.admin.ch/eli/collection/oc/2025"
+        },
+        "memorialYear": {
+          "xsd:int": 2025
+        },
+        "publicationDate": {
+          "xsd:date": "2025-11-14"
+        }
+      },
+      "references": {
+        "isRealizedBy": [
+          "https://fedlex.data.admin.ch/eli/collection/oc/2025/202/de",
+          "https://fedlex.data.admin.ch/eli/collection/oc/2025/202/it",
+          "https://fedlex.data.admin.ch/eli/collection/oc/2025/202/fr"
+        ]
+      }
     },
     {
       "uri": "https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6810",
@@ -182,6 +212,10 @@
     {
       "uri": "https://fedlex.data.admin.ch/eli/oc/2025/709/de/docx",
       "type": "Manifestation",
+      "references": {
+        "rightsHolder": "https://fedlex.data.admin.ch/vocabulary/legal-institution/262",
+        "publisher": "https://fedlex.data.admin.ch/vocabulary/legal-institution/262"
+      },
       "attributes": {
         "format": {
           "rdfs:Resource": "http://publications.europa.eu/resource/authority/file-type/DOCX"
@@ -302,6 +336,10 @@
     {
       "uri": "https://fedlex.data.admin.ch/eli/oc/2025/709/fr/docx",
       "type": "Manifestation",
+      "references": {
+        "rightsHolder": "https://fedlex.data.admin.ch/vocabulary/legal-institution/262",
+        "publisher": "https://fedlex.data.admin.ch/vocabulary/legal-institution/262"
+      },
       "attributes": {
         "format": {
           "rdfs:Resource": "http://publications.europa.eu/resource/authority/file-type/DOCX"
@@ -386,6 +424,10 @@
     {
       "uri": "https://fedlex.data.admin.ch/eli/oc/2025/709/it/docx",
       "type": "Manifestation",
+      "references": {
+        "rightsHolder": "https://fedlex.data.admin.ch/vocabulary/legal-institution/262",
+        "publisher": "https://fedlex.data.admin.ch/vocabulary/legal-institution/262"
+      },
       "attributes": {
         "format": {
           "rdfs:Resource": "http://publications.europa.eu/resource/authority/file-type/DOCX"
@@ -423,6 +465,49 @@
           "rdfs:Resource": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/oc/2025/709/it/pdf-a/fedlex-data-admin-ch-eli-oc-2025-709-it-pdf-a.pdf"
         }
       }
+    },
+    {
+      "uri": "https://fedlex.data.admin.ch/eli/collection/oc/2025/202/de",
+      "type": "Expression",
+      "references": {
+        "language": "http://publications.europa.eu/resource/authority/language/DEU"
+      },
+      "attributes": {
+        "title": {
+          "xsd:string": ""
+        }
+      }
+    },
+    {
+      "uri": "https://fedlex.data.admin.ch/eli/collection/oc/2025/202/it",
+      "type": "Expression",
+      "references": {
+        "language": "http://publications.europa.eu/resource/authority/language/ITA"
+      },
+      "attributes": {
+        "title": {
+          "xsd:string": ""
+        }
+      }
+    },
+    {
+      "uri": "https://fedlex.data.admin.ch/eli/collection/oc/2025/202/fr",
+      "type": "Expression",
+      "references": {
+        "language": "http://publications.europa.eu/resource/authority/language/FRA"
+      },
+      "attributes": {
+        "title": {
+          "xsd:string": ""
+        }
+      }
+    },
+    {
+      "uri": "https://fedlex.data.admin.ch/vocabulary/legal-institution/262",
+      "type": [
+        "Concept",
+        "LegalInstitution"
+      ]
     }
   ],
   "facets": {
@@ -453,7 +538,7 @@
     "sortingDateTime": "2025-11-14T10:14:41.960Z",
     "taxonomyId": "414.715",
     "sortingDate": "2025-11-14",
-    "modified": "2025-11-14T11:26:06.605074",
+    "modified": "2026-12-19T10:54:40.708798",
     "theme": {
       "themeId": "4",
       "themeUri": "https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6332"
